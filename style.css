@@ -33,20 +33,46 @@
     background-color: #a9aca9;
     display: grid;
     grid-template-columns: 2fr 1fr;
-    gap: 10px;
+    gap: 40px;
+    padding: 30px;
+    padding-bottom: 0; 
 }
 
 .notifications {
     display: grid;
-    grid-area: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 5px;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
 }
 
 .notifications .cell {
     border: 1px solid black;
     background-color: #0da53b;
-
+    height: 200px;
 }
 
+.dashboard {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 100px;
+}
 
+.dashboard ul li {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    font-size: 20px;
+}
 
+.dashboard ul {
+    display: grid;
+    row-gap: 20px;
+}
+
+.dashboard ul li img {
+    height: 40px;
+}
+
+.dashboard p {
+    font-size: 1.5rem;
+}
