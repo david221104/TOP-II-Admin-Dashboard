@@ -1,0 +1,52 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+#container {
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+}
+
+.header{
+    grid-area: 1 / 2 / 2 / 3;
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+}
+
+.dashboard {
+    background-color: #7797f0;
+    grid-area: 1 / 1 / 3 / 2;
+}
+
+.header2 {
+    background-color: red;
+}
+
+.header1 {
+    background-color: yellow;
+}
+
+.working_place {
+    background-color: #a9aca9;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 10px;
+}
+
+.notifications {
+    display: grid;
+    grid-area: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 5px;
+}
+
+.notifications .cell {
+    border: 1px solid black;
+    background-color: #0da53b;
+
+}
+
+
+
